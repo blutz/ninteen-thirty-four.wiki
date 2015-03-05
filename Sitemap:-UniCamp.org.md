@@ -114,3 +114,4 @@ Documents
 
 Forwards:
 * unicamp.org/campathon -> Current campathon page
+* unicamp.org/donate -> Current donation page
